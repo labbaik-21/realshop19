@@ -178,6 +178,7 @@
       }
 
       .product-long-description {
+          font-size: 18px;
           margin-top: 20px;
           text-align: justify;
           font-weight: 500;
@@ -229,5 +230,6 @@
               width: 66px;
 
           }
+
 
       }
